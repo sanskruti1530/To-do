@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> To-Do List</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>To-do</h1>
+
+        <div class="stats-section">
+            <div class="stat-box">
+                <span id="streak-count">0</span>
+                <p>Day Streak 🔥</p>
+            </div>
+            <div class="stat-box">
+                <span id="level-display">Apprentice</span>
+                <p>Current Level</p>
+            </div>
+        </div>
+
+        <div class="input-section">
+            <input type="text" id="task-input" placeholder="What to do now ?">
+            <select id="priority-select">
+                <option value="later">⏳ Do Later</option>
+                <option value="now">⚡️ Do Now</option>
+                <option value="delegate">🗑️ Delegate</option>
+            </select>
+            <button id="add-button">Add</button>
+        </div>
+        
+        <ul id="task-list">
+        </ul>
+
+        <button id="clear-all-button" class="reset-button">Close All Cases</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
